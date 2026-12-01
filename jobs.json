@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-29T16:26-05:00",
- "count": 51,
+ "checked": "2026-11-30T19:19-05:00",
+ "count": 49,
  "jobs": [
   {
    "id": "1486ec69-2b03-4f69-bbe3-4f6248992c91",
@@ -86,40 +86,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
-  },
-  {
-   "id": "60286a9a-49ea-43ea-9e6b-a8303840fb47",
-   "t": "Public Health Nurse",
-   "req": "PUBLI003333",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Shilo",
-     "MB",
-     49.838,
-     -99.463
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a full-time Public Health Registered Nurse to join the team in Shilo, Manitoba!"
-  },
-  {
-   "id": "54359b73-5345-458c-8b0e-6c8d26884eea",
-   "t": "Licensed Practical Nurse",
-   "req": "REGIS002787",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Wainwright",
-     "AB",
-     52.842,
-     -110.829
-    ]
-   ],
-   "b": "The LPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
   },
   {
    "id": "33caf229-ca89-4556-b50f-f93e5d9f800e",
