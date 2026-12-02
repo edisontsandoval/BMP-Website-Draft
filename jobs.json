@@ -1,6 +1,6 @@
 {
- "checked": "2026-11-30T23:10-05:00",
- "count": 49,
+ "checked": "2026-12-02T04:22-05:00",
+ "count": 46,
  "jobs": [
   {
    "id": "1486ec69-2b03-4f69-bbe3-4f6248992c91",
@@ -219,23 +219,6 @@
      "ON",
      44.258,
      -76.49
-    ]
-   ],
-   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "1553f3b6-83cf-4093-825d-218659f267ff",
-   "t": "Registered Practical Nurse",
-   "req": "REGIS003431",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-20",
-   "loc": [
-    [
-     "Toronto",
-     "ON",
-     43.654,
-     -79.384
     ]
    ],
    "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
@@ -477,23 +460,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Valcartier, QC! We're looking for dedicated professionals to make a meaningful impact in Military Health Services. **$1000 signing bonus**"
-  },
-  {
-   "id": "9851913d-163e-4b37-9e9d-b6687f472c7b",
-   "t": "Clinic Registered Practical Nurse",
-   "req": "LICEN003405",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-10",
-   "loc": [
-    [
-     "Petawawa",
-     "ON",
-     45.892,
-     -77.255
-    ]
-   ],
-   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
   },
   {
    "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
@@ -762,23 +728,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time bilingual Licensed Practical Nurse/Registered Practical Nurse with one (1) year of experience to join the team in Ottawa, Ontario.  The successful RPN/LPN provides services to patients on a walk-in and appointment basis in various primary and ambulatory care settings such as the Care Delivery Unit (CDU), treatment room, and specialty clinic in both French and English."
-  },
-  {
-   "id": "0cf237f9-d8d4-4245-86a1-5000e234b54b",
-   "t": "Clinical Nurse Lead",
-   "req": "CLINI003328",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-10-26",
-   "loc": [
-    [
-     "Surrey",
-     "BC",
-     49.106,
-     -122.828
-    ]
-   ],
-   "b": "The Clinical Nurse Lead provides onsite clinical leadership and operational support within the BC Immigration Holding Centre."
   },
   {
    "id": "4b34ff0e-7e6c-4264-b5af-993c44badc92",
