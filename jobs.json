@@ -1,7 +1,109 @@
 {
- "checked": "2026-12-07T22:09-05:00",
- "count": 46,
+ "checked": "2026-12-08T17:36-05:00",
+ "count": 50,
  "jobs": [
+  {
+   "id": "3998674f-d987-4ba8-b891-bdfdf256bb2b",
+   "t": "Public Health Community Health  Registered Nurse",
+   "req": "COMMU003479",
+   "ft": false,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Moose Jaw",
+     "SK",
+     50.394,
+     -105.548
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a part-time (Fridays- day shift 7.5/hrs ) PHN Community Care Nurse in Moose Jaw, Saskatchewan to provide service to our client in a primary healthcare setting."
+  },
+  {
+   "id": "19edbf61-4032-4726-873b-b9d4cb19f5e3",
+   "t": "Licensed Practical Nurse",
+   "req": "REGIS003478",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Edmonton",
+     "AB",
+     51.047,
+     -114.063
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
+  },
+  {
+   "id": "3a5ce194-3fda-4869-92cb-ff3644b85bb6",
+   "t": "Public Health - Community Health Nurse",
+   "req": "PUBLI003476",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Gagetown",
+     "NB",
+     45.78,
+     -66.153
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Gagetown, NB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
+  },
+  {
+   "id": "47ded8bf-43b6-4652-a809-652425c51f54",
+   "t": "Public Health - Community Health Nurse",
+   "req": "PUBLI003474",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Halifax",
+     "NS",
+     45.191,
+     -62.294
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Halifax, NS! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
+  },
+  {
+   "id": "1a03bb1a-d701-416a-a4fb-67a52e21e71f",
+   "t": "Primary Care Registered Nurse Clinic",
+   "req": "PRIMA003473",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Toronto",
+     "ON",
+     43.654,
+     -79.384
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a full-time Primary Care Nurse in Toronto, ON to provide service to our client in a primary healthcare setting."
+  },
+  {
+   "id": "2aa43345-ec00-4f2b-8013-0ecb77de76c5",
+   "t": "Primary Care Nurse",
+   "req": "PRIMA003472",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-08",
+   "loc": [
+    [
+     "Bagotville",
+     "QC",
+     48.411,
+     -71.261
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a full-time RN Primary Care (PCN) in Bagotville, QC to provide service to our client in a primary healthcare setting."
+  },
   {
    "id": "20198612-0ec1-4ca1-9a8a-40c852ea3b20",
    "t": "Clinic Licensed Practical Nurse LPN",
@@ -375,40 +477,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time Bilingual Primary Care Nurse in Saint-Jean-sur-Richelieu, QC to provide service to our client in a primary healthcare setting. **$1000 Signing Bonus**"
-  },
-  {
-   "id": "f92e3418-0cc0-4dac-9fd0-40eff35d49b9",
-   "t": "Bilingual Licensed Practical Nurse",
-   "req": "LICEN002437",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-19",
-   "loc": [
-    [
-     "Saint-Jean-sur-Richelieu",
-     "QC",
-     45.3,
-     -73.289
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Bilingual Licensed Practical Nurse to join our team in Saint-Jean-sur-Richelieu, QC! We're looking for dedicated professionals to make a meaningful impact in Military Health Services. **$1000 Signing Bonus**"
-  },
-  {
-   "id": "77480254-0307-484f-ac5f-48f82641d1b0",
-   "t": "Licensed Practical Nurse",
-   "req": "LICEN003327",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-19",
-   "loc": [
-    [
-     "Sherbrooke",
-     "QC",
-     45.405,
-     -71.893
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Valcartier, QC! We're looking for dedicated professionals to make a meaningful impact in Military Health Services ($1000 Signing Bonus)"
   },
   {
    "id": "d57b2e91-f6db-420e-a94a-d53b85ad0790",
