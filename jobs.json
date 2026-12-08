@@ -1,7 +1,75 @@
 {
- "checked": "2026-12-06T16:28-05:00",
+ "checked": "2026-12-07T19:44-05:00",
  "count": 46,
  "jobs": [
+  {
+   "id": "20198612-0ec1-4ca1-9a8a-40c852ea3b20",
+   "t": "Clinic Licensed Practical Nurse LPN",
+   "req": "LICEN003434",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Shilo",
+     "MB",
+     49.838,
+     -99.463
+    ]
+   ],
+   "b": "The LPN shall possess, as a minimum, one (1) part-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
+  },
+  {
+   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
+   "t": "Registered Practical Nurse",
+   "req": "REGIS003440",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Meaford",
+     "ON",
+     44.59,
+     -80.733
+    ]
+   ],
+   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
+  },
+  {
+   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
+   "t": "BILINGUAL RN Case Manager Care Coordinator",
+   "req": "BILIN003303",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Ottawa",
+     "ON",
+     45.326,
+     -75.128
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
+  },
+  {
+   "id": "63f9497c-a495-449a-a52f-79433362c497",
+   "t": "Pharmacist",
+   "req": "PHARM003341",
+   "ft": true,
+   "cat": "Other Care and Support to Patients",
+   "d": "2026-12-07",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
+  },
   {
    "id": "1486ec69-2b03-4f69-bbe3-4f6248992c91",
    "t": "Pharmacist",
@@ -20,40 +88,6 @@
    "b": "Bayshore Medical Personnel is excited to announce a part-time contract opportunity (7.5hrs/week) for a Pharmacist to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
   },
   {
-   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
-   "t": "Registered Practical Nurse",
-   "req": "REGIS003440",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Meaford",
-     "ON",
-     44.59,
-     -80.733
-    ]
-   ],
-   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
-   "t": "BILINGUAL RN Case Manager Care Coordinator",
-   "req": "BILIN003303",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Ottawa",
-     "ON",
-     45.326,
-     -75.128
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
-  },
-  {
    "id": "f0028f7b-fc37-420b-b0be-af04728c50fa",
    "t": "Pharmacist",
    "req": "PHARM003080",
@@ -69,23 +103,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Pharmacist to join our team in Petawawa, ON! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
-  },
-  {
-   "id": "63f9497c-a495-449a-a52f-79433362c497",
-   "t": "Pharmacist",
-   "req": "PHARM003341",
-   "ft": true,
-   "cat": "Other Care and Support to Patients",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
   },
   {
    "id": "33caf229-ca89-4556-b50f-f93e5d9f800e",
@@ -188,23 +205,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time Licensed Practical Nurse (LPN) with one (1) full-time equivalent year of experience to join the team in Cold Lake, Alberta."
-  },
-  {
-   "id": "20198612-0ec1-4ca1-9a8a-40c852ea3b20",
-   "t": "Clinic Licensed Practical Nurse LPN",
-   "req": "LICEN003434",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-23",
-   "loc": [
-    [
-     "Shilo",
-     "MB",
-     49.838,
-     -99.463
-    ]
-   ],
-   "b": "The LPN shall possess, as a minimum, one (1) part-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
   },
   {
    "id": "67df50e6-b0d3-48a6-8618-b20c2774f585",
