@@ -1,7 +1,92 @@
 {
- "checked": "2026-12-09T23:31-05:00",
- "count": 46,
+ "checked": "2026-12-10T23:41-05:00",
+ "count": 45,
  "jobs": [
+  {
+   "id": "1486ec69-2b03-4f69-bbe3-4f6248992c91",
+   "t": "Pharmacist",
+   "req": "PHARM002447",
+   "ft": false,
+   "cat": "Other Care and Support to Patients",
+   "d": "2026-12-11",
+   "loc": [
+    [
+     "Edmonton",
+     "AB",
+     51.047,
+     -114.063
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a part-time contract opportunity (7.5hrs/week) for a Pharmacist to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
+  },
+  {
+   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
+   "t": "BILINGUAL RN Case Manager Care Coordinator",
+   "req": "BILIN003303",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-11",
+   "loc": [
+    [
+     "Ottawa",
+     "ON",
+     45.326,
+     -75.128
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
+  },
+  {
+   "id": "7d22ed53-bf3d-4797-8e4f-1fcc0c0f9453",
+   "t": "Licensed Practical Nurse",
+   "req": "REGIS003329",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-11",
+   "loc": [
+    [
+     "Winnipeg",
+     "MB",
+     49.9,
+     -97.139
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Winnipeg, MB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
+  },
+  {
+   "id": "63f9497c-a495-449a-a52f-79433362c497",
+   "t": "Pharmacist",
+   "req": "PHARM003341",
+   "ft": true,
+   "cat": "Other Care and Support to Patients",
+   "d": "2026-12-11",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
+  },
+  {
+   "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
+   "t": "Registered Practical Nurse",
+   "req": "LICEN003402",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-11",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Registered Practical Nurse to join our team in Borden, ON! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
+  },
   {
    "id": "d84606e4-a792-4dd6-aa39-8dd6a83bbfc3",
    "t": "Client Services Coordinator",
@@ -118,23 +203,6 @@
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Halifax, NS! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
   },
   {
-   "id": "1a03bb1a-d701-416a-a4fb-67a52e21e71f",
-   "t": "Primary Care Registered Nurse Clinic",
-   "req": "PRIMA003473",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-08",
-   "loc": [
-    [
-     "Toronto",
-     "ON",
-     43.654,
-     -79.384
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a full-time Primary Care Nurse in Toronto, ON to provide service to our client in a primary healthcare setting."
-  },
-  {
    "id": "2aa43345-ec00-4f2b-8013-0ecb77de76c5",
    "t": "Primary Care Nurse",
    "req": "PRIMA003472",
@@ -184,57 +252,6 @@
     ]
    ],
    "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
-   "t": "BILINGUAL RN Case Manager Care Coordinator",
-   "req": "BILIN003303",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-07",
-   "loc": [
-    [
-     "Ottawa",
-     "ON",
-     45.326,
-     -75.128
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
-  },
-  {
-   "id": "63f9497c-a495-449a-a52f-79433362c497",
-   "t": "Pharmacist",
-   "req": "PHARM003341",
-   "ft": true,
-   "cat": "Other Care and Support to Patients",
-   "d": "2026-12-07",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
-  },
-  {
-   "id": "1486ec69-2b03-4f69-bbe3-4f6248992c91",
-   "t": "Pharmacist",
-   "req": "PHARM002447",
-   "ft": false,
-   "cat": "Other Care and Support to Patients",
-   "d": "2026-11-24",
-   "loc": [
-    [
-     "Edmonton",
-     "AB",
-     51.047,
-     -114.063
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a part-time contract opportunity (7.5hrs/week) for a Pharmacist to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
   },
   {
    "id": "d3204e5b-96b3-469a-a7b3-f50fb0a46b83",
@@ -492,23 +509,6 @@
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Valcartier, QC! We're looking for dedicated professionals to make a meaningful impact in Military Health Services. **$1000 signing bonus**"
   },
   {
-   "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
-   "t": "Registered Practical Nurse",
-   "req": "LICEN003402",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-10",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Registered Practical Nurse to join our team in Borden, ON! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
-  },
-  {
    "id": "26a97a43-d654-4e50-b4ad-65b9b1c27e20",
    "t": "Gestionnaire des opérations cliniques",
    "req": "CLINI003383",
@@ -724,23 +724,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is excited to announce a Full-time Contract opportunity for a Licensed Practical Nurse with one (1) year of experience to join the team in Winnipeg, Manitoba.  We're looking for dedicated professionals to make a meaningful impact in Military Health Services!"
-  },
-  {
-   "id": "7d22ed53-bf3d-4797-8e4f-1fcc0c0f9453",
-   "t": "Licensed Practical Nurse",
-   "req": "REGIS003329",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-11-04",
-   "loc": [
-    [
-     "Winnipeg",
-     "MB",
-     49.9,
-     -97.139
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Winnipeg, MB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
   },
   {
    "id": "96bbd3a3-66db-4f0c-933d-cef24fb71d7b",
