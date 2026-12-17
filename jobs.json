@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-16T16:54-05:00",
- "count": 45,
+ "checked": "2026-12-17T12:19-05:00",
+ "count": 44,
  "jobs": [
   {
    "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
@@ -409,23 +409,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time bilingual Licensed Practical Nurse/Registered Practical Nurse with one (1) year of experience to join the team in Ottawa, Ontario.  The successful RPN/LPN provides services to patients on a walk-in and appointment basis in various primary and ambulatory care settings such as the Care Delivery Unit (CDU), treatment room, and specialty clinic in both French and English."
-  },
-  {
-   "id": "19edbf61-4032-4726-873b-b9d4cb19f5e3",
-   "t": "Licensed Practical Nurse",
-   "req": "REGIS003478",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Edmonton",
-     "AB",
-     51.047,
-     -114.063
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
   },
   {
    "id": "e179fa69-d37a-4281-8353-727808108421",
