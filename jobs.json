@@ -1,7 +1,58 @@
 {
- "checked": "2026-12-20T12:54-05:00",
- "count": 43,
+ "checked": "2026-12-21T15:24-05:00",
+ "count": 44,
  "jobs": [
+  {
+   "id": "f0a2f2d3-bb8b-4d7e-877c-e350aae36c38",
+   "t": "Primary Care Registered Nurse",
+   "req": "PRIMA003549",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-21",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a Primary Care Nurse (PCN) to provide service to our client in Borden, Ontario."
+  },
+  {
+   "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
+   "t": "Registered Practical Nurse",
+   "req": "LICEN003402",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-21",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Registered Practical Nurse to join our team in Borden, ON! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
+  },
+  {
+   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
+   "t": "Registered Practical Nurse",
+   "req": "REGIS003440",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-21",
+   "loc": [
+    [
+     "Meaford",
+     "ON",
+     44.59,
+     -80.733
+    ]
+   ],
+   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
+  },
   {
    "id": "1c123c9c-94a3-4792-a28c-12033ebb583c",
    "t": "Mental Health Registered Nurse",
@@ -69,23 +120,6 @@
     ]
    ],
    "b": "The LPN shall possess, as a minimum, one (1) part-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
-   "t": "Registered Practical Nurse",
-   "req": "REGIS003440",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-16",
-   "loc": [
-    [
-     "Meaford",
-     "ON",
-     44.59,
-     -80.733
-    ]
-   ],
-   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
   },
   {
    "id": "63f9497c-a495-449a-a52f-79433362c497",
@@ -392,23 +426,6 @@
     ]
    ],
    "b": "The LPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
-   "t": "Registered Practical Nurse",
-   "req": "LICEN003402",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Registered Practical Nurse to join our team in Borden, ON! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
   },
   {
    "id": "96bbd3a3-66db-4f0c-933d-cef24fb71d7b",
