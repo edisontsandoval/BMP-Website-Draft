@@ -1,7 +1,126 @@
 {
- "checked": "2026-12-23T14:41-05:00",
- "count": 44,
+ "checked": "2026-12-24T12:54-05:00",
+ "count": 45,
  "jobs": [
+  {
+   "id": "3a5ce194-3fda-4869-92cb-ff3644b85bb6",
+   "t": "Public Health - Community Health Nurse",
+   "req": "PUBLI003476",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Gagetown",
+     "NB",
+     45.78,
+     -66.153
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Gagetown, NB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
+  },
+  {
+   "id": "33caf229-ca89-4556-b50f-f93e5d9f800e",
+   "t": "Public Health - Community Health Nurse",
+   "req": "PUBLI003439",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Edmonton",
+     "AB",
+     51.047,
+     -114.063
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Edmonton, AB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
+  },
+  {
+   "id": "d3204e5b-96b3-469a-a7b3-f50fb0a46b83",
+   "t": "Bilingual Primary Care Registered Nurse",
+   "req": "BILIN003437",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Ottawa",
+     "ON",
+     45.326,
+     -75.128
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a Part-time (22.5/hrs) Bilingual Primary Care Registered Nurse in Ottawa, ON to provide service to our client in a primary healthcare setting."
+  },
+  {
+   "id": "20198612-0ec1-4ca1-9a8a-40c852ea3b20",
+   "t": "Clinic Licensed Practical Nurse LPN",
+   "req": "LICEN003434",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Shilo",
+     "MB",
+     49.838,
+     -99.463
+    ]
+   ],
+   "b": "The LPN shall possess, as a minimum, one (1) part-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
+  },
+  {
+   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
+   "t": "Registered Practical Nurse",
+   "req": "REGIS003440",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Meaford",
+     "ON",
+     44.59,
+     -80.733
+    ]
+   ],
+   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
+  },
+  {
+   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
+   "t": "BILINGUAL RN Case Manager Care Coordinator",
+   "req": "BILIN003303",
+   "ft": true,
+   "cat": "Nurse",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Ottawa",
+     "ON",
+     45.326,
+     -75.128
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
+  },
+  {
+   "id": "63f9497c-a495-449a-a52f-79433362c497",
+   "t": "Pharmacist",
+   "req": "PHARM003341",
+   "ft": true,
+   "cat": "Other Care and Support to Patients",
+   "d": "2026-12-24",
+   "loc": [
+    [
+     "Borden",
+     "ON",
+     44.283,
+     -79.894
+    ]
+   ],
+   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
+  },
   {
    "id": "96b122f4-92da-45d5-bfcb-d147206c8971",
    "t": "Registered Practical Nurse",
@@ -37,23 +156,6 @@
    "b": "Bayshore Medical Personnel is seeking a Primary Care Nurse (PCN) to provide service to our client in Borden, Ontario."
   },
   {
-   "id": "d1a0b4c7-4df6-48fe-9a89-a0723d64bc4e",
-   "t": "Registered Practical Nurse",
-   "req": "REGIS003440",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-21",
-   "loc": [
-    [
-     "Meaford",
-     "ON",
-     44.59,
-     -80.733
-    ]
-   ],
-   "b": "The RPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
    "id": "1c123c9c-94a3-4792-a28c-12033ebb583c",
    "t": "Mental Health Registered Nurse",
    "req": "MENTA002864",
@@ -86,57 +188,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a part-time (Fridays- day shift 7.5/hrs ) PHN Community Care Nurse in Moose Jaw, Saskatchewan to provide service to our client in a primary healthcare setting."
-  },
-  {
-   "id": "3a5ce194-3fda-4869-92cb-ff3644b85bb6",
-   "t": "Public Health - Community Health Nurse",
-   "req": "PUBLI003476",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-18",
-   "loc": [
-    [
-     "Gagetown",
-     "NB",
-     45.78,
-     -66.153
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Community Health Nurse to join our team in Gagetown, NB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services."
-  },
-  {
-   "id": "20198612-0ec1-4ca1-9a8a-40c852ea3b20",
-   "t": "Clinic Licensed Practical Nurse LPN",
-   "req": "LICEN003434",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-18",
-   "loc": [
-    [
-     "Shilo",
-     "MB",
-     49.838,
-     -99.463
-    ]
-   ],
-   "b": "The LPN shall possess, as a minimum, one (1) part-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
-  },
-  {
-   "id": "63f9497c-a495-449a-a52f-79433362c497",
-   "t": "Pharmacist",
-   "req": "PHARM003341",
-   "ft": true,
-   "cat": "Other Care and Support to Patients",
-   "d": "2026-12-16",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a full-time Pharmacist to provide service to our client in Borden, ON.  Our Pharmacists are the medication management experts of the multidisciplinary healthcare team, and play a critical role in the clinics."
   },
   {
    "id": "d2564732-b8f6-4b85-8584-48b954760237",
@@ -190,23 +241,6 @@
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Pharmacy Assistant to join our team in Ottawa, ON! We're looking for dedicated professionals with at least 3 years of experience as a Pharmacy Assistant."
   },
   {
-   "id": "5cc9e630-15f0-43d1-8c16-6e2a7a5c26a0",
-   "t": "BILINGUAL RN Case Manager Care Coordinator",
-   "req": "BILIN003303",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Ottawa",
-     "ON",
-     45.326,
-     -75.128
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a BILINGUAL (FR/ENG) full-time RN Case Manager (Care Coordinator) in Ottawa, Ontario to provide case management service to our client’s members who suffer from protracted and complex health issues."
-  },
-  {
    "id": "626b25d8-1b92-4032-ba46-5cd78510db3f",
    "t": "Bilingual Primary Care Registered Nurse",
    "req": "PRIMA003175",
@@ -222,23 +256,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is seeking a full-time Bilingual Primary Care Registered Nurse in Ottawa, ON to provide service to our client in a primary healthcare setting."
-  },
-  {
-   "id": "d3204e5b-96b3-469a-a7b3-f50fb0a46b83",
-   "t": "Bilingual Primary Care Registered Nurse",
-   "req": "BILIN003437",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Ottawa",
-     "ON",
-     45.326,
-     -75.128
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is seeking a Part-time (22.5/hrs) Bilingual Primary Care Registered Nurse in Ottawa, ON to provide service to our client in a primary healthcare setting."
   },
   {
    "id": "586135d4-1cca-43a1-8e22-e040711869c7",
