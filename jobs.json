@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-29T15:56-05:00",
- "count": 45,
+ "checked": "2026-12-30T18:00-05:00",
+ "count": 43,
  "jobs": [
   {
    "id": "3a5ce194-3fda-4869-92cb-ff3644b85bb6",
@@ -394,23 +394,6 @@
    "b": "Bayshore Medical Personnel is excited to announce a Full-Time contract opportunity for a Mental Health Registered Nurse to join our team in Vancouver, BC! We're looking for dedicated professionals to make a meaningful impact in Military Health Services, with three (3) years of experience in Mental Health in the last (five) 5 years."
   },
   {
-   "id": "8edc33c8-c57e-4d33-9f5b-2d267b659f03",
-   "t": "Registered Practical Nurse",
-   "req": "REGIS002651",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Borden",
-     "ON",
-     44.283,
-     -79.894
-    ]
-   ],
-   "b": "Bayshore Medical Personnel is excited to announce a Full-time Contract opportunity for a Registered Practical Nurse (RPN/LPN) with one (1) year of experience to join the team in Borden, Ontario.  We're looking for dedicated professionals to make a meaningful impact in Military Health Services!"
-  },
-  {
    "id": "7d22ed53-bf3d-4797-8e4f-1fcc0c0f9453",
    "t": "Licensed Practical Nurse",
    "req": "REGIS003329",
@@ -426,23 +409,6 @@
     ]
    ],
    "b": "Bayshore Medical Personnel is excited to announce a full-time contract opportunity for a Licensed Practical Nurse to join our team in Winnipeg, MB! We're looking for dedicated professionals to make a meaningful impact in Military Health Services"
-  },
-  {
-   "id": "4b34ff0e-7e6c-4264-b5af-993c44badc92",
-   "t": "Licensed Practical Nurse",
-   "req": "RPNLP002960",
-   "ft": true,
-   "cat": "Nurse",
-   "d": "2026-12-15",
-   "loc": [
-    [
-     "Esquimalt",
-     "BC",
-     48.429,
-     -123.424
-    ]
-   ],
-   "b": "The LPN shall possess, as a minimum, one (1) full-time equivalent year of experience within the last 3 years in nursing practice conducting patient assessments and providing direct nursing care for a broad range of diseases in the adult population in a primary care or ambulatory care setting."
   },
   {
    "id": "96bbd3a3-66db-4f0c-933d-cef24fb71d7b",
